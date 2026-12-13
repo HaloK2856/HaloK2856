@@ -8,7 +8,7 @@ AI agent builder focused on maintainer tooling and LLM applications.
 - **Video & content pipelines** — programmatic media generation and publishing workflows
 
 ## Currently
-- Contributing to [DeepTutor](https://github.com/HKUDS/DeepTutor) — fixes, search providers and issue triage
+- Building issue-triage and maintainer-workflow agents
 - Exploring how AI agents can take real maintenance load off open-source maintainers
 
 ## Stack
