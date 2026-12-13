@@ -1,16 +1,18 @@
-## Hi there 👋
+# Halo K
 
-<!--
-**HaloK2856/HaloK2856** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI agent builder focused on maintainer tooling and LLM applications.
 
-Here are some ideas to get you started:
+## What I build
+- **Issue triage agents** — classify, deduplicate and draft replies for open-source maintainers, with every action staged for human approval
+- **LLM app tooling** — Python services, provider integrations and automation around real maintainer workflows
+- **Video & content pipelines** — programmatic media generation and publishing workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Contributing to [DeepTutor](https://github.com/HKUDS/DeepTutor) — fixes, search providers and issue triage
+- Exploring how AI agents can take real maintenance load off open-source maintainers
+
+## Stack
+Python · TypeScript · LLM APIs · agent frameworks · GitHub Actions
+
+## Elsewhere
+- X: [@HaloK2856](https://x.com/HaloK2856)
